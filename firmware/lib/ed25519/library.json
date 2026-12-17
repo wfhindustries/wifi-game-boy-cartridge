@@ -1,0 +1,5 @@
+{
+    "name": "ed25519",
+    "version": "1.0.0",
+    "description": "Ed25519 elliptic curve crypto (copied from MeshCore bundled lib)"
+}
